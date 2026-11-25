@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-👨🏻‍💻 I am a first-year NLP PhD student at MBZUAI, supervised by [Prof. Yova Kementchedjhieva](https://yovakem.github.io/). I also work closely with my friend [Yaxin Luo](https://yaxin9luo.github.io/), and I am glad to have worked on research projects under the supervision of [Prof. Dimitrios Papadopoulos](https://people.csail.mit.edu/dimpapa/) and [Prof. Weizhi Meng](https://scholar.google.com/citations?user=OlepJ5wAAAAJ).
+👨🏻‍💻 I am a second-year NLP Master student at MBZUAI, supervised by [Prof. Yova Kementchedjhieva](https://yovakem.github.io/). I also work closely with my friend [Yaxin Luo](https://yaxin9luo.github.io/), and I am glad to have worked on research projects under the supervision of [Prof. Dimitrios Papadopoulos](https://people.csail.mit.edu/dimpapa/) and [Prof. Weizhi Meng](https://scholar.google.com/citations?user=OlepJ5wAAAAJ).
 
 📔 My current research interests lie in agents, especially agents designed for long-horizon tasks. I am particularly interested in memory systems for agents: how an agent can build, maintain, and use long-term memory across extended interactions, evolving tasks, and changing contexts. I hope to explore memory mechanisms that go beyond simply storing past context, and instead help agents remember what matters, update their understanding over time, and make better use of previous experience in future tasks.
 
