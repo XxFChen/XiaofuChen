@@ -412,11 +412,11 @@
 
   /* Camera & per-chapter text-safe feather mask keyframes */
   var CAM_KEYS = [
-    { eye: [-0.95, 1.35, 5.10], target: [-0.82, -0.04, 0.00], fov: 44, textZone: [-0.54,  0.04, 0.62, 0.62], textDim: 0.74 }, // 0: Overview
+    { eye: [-0.95, 1.35, 5.10], target: [-0.82, -0.04, 0.00], fov: 44, textZone: [ 0.04, -0.04, 0.90, 0.72], textDim: 0.56 }, // 0: Overview
     { eye: [-1.42, 0.85, 5.00], target: [-1.06,  0.02, 0.00], fov: 42, textZone: [-0.48, -0.02, 0.60, 0.74], textDim: 0.78 }, // 1: Experience
     { eye: [-0.15, 0.45, 5.95], target: [ 0.00, -0.02, 0.00], fov: 46, textZone: [ 0.00, -0.02, 1.05, 0.64], textDim: 0.82 }, // 2: Publications
     { eye: [-1.72, 0.88, 5.15], target: [-1.36,  0.00, 0.00], fov: 44, textZone: [-0.42, -0.02, 0.70, 0.66], textDim: 0.84 }, // 3: Education
-    { eye: [ 0.00, 0.68, 5.65], target: [ 0.00, -0.22, 0.00], fov: 46, textZone: [-0.46, -0.08, 0.62, 0.62], textDim: 0.72 }  // 4: Contact
+    { eye: [ 0.00, 0.68, 5.65], target: [ 0.00, -0.22, 0.00], fov: 46, textZone: [-0.28, -0.06, 0.78, 0.66], textDim: 0.68 }  // 4: Contact
   ];
 
   var VERT_SRC = [
