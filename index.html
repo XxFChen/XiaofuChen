@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xiaofu Chen — Evaluation &amp; Benchmarks</title>
+  <meta name="description" content="Xiaofu Chen — M.Sc. NLP student at MBZUAI and AI Research Intern on Meituan's LongCat team, designing benchmarks and automated evaluators for LLMs, VLMs and agents.">
+  <meta name="author" content="Xiaofu Chen">
+  <meta property="og:title" content="Xiaofu Chen">
+  <meta property="og:description" content="Designing faithful evaluations for frontier models and agents.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xxfchen.github.io/XiaofuChen/">
+  <meta name="theme-color" content="#F5F8FF" id="meta-theme">
+  <link rel="icon" href="assets/site/favicon.svg" type="image/svg+xml">
+
+  <link rel="preload" href="assets/site/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site/style.css">
+</head>
+<body>
+
+  <!-- Luminous Multi-Bloom Light-Blue Atmospheric Gradient -->
+  <div class="bg-aurora" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+  </div>
+
+  <canvas id="eval-field" aria-hidden="true"></canvas>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ==================== FEATHER-LIGHT TOP BAR ==================== -->
+  <header class="topbar" id="topbar">
+    <button type="button" class="wordmark" data-scroll-to="overview">XIAOFU CHEN</button>
+
+    <nav class="top-nav" id="top-nav" aria-label="Chapters">
+      <button type="button" class="nav-link is-active" data-scroll-to="overview" data-idx="0">Overview</button>
+      <button type="button" class="nav-link" data-scroll-to="experience" data-idx="1">Experience</button>
+      <button type="button" class="nav-link" data-scroll-to="publications" data-idx="2">Publications</button>
+      <button type="button" class="nav-link" data-scroll-to="education" data-idx="3">Education</button>
+      <button type="button" class="nav-link" data-scroll-to="contact" data-idx="4">Contact</button>
+      <span class="nav-underline" id="nav-underline" aria-hidden="true"></span>
+    </nav>
+
+    <div class="top-right">
+      <span class="nav-progress" id="nav-progress">01 / 05</span>
+      <span class="nav-stage" id="nav-stage" aria-hidden="true">TOPOGRAPHY</span>
+      <a class="nav-email" href="mailto:cxfb1t@163.com">Email ↗</a>
+    </div>
+  </header>
+
+  <!-- ==================== PROGRESSIVE SCROLL JOURNEY ==================== -->
+  <main class="journey" id="journey">
+
+    <!-- 01 · OVERVIEW -->
+    <section class="chapter chapter-hero in-view" id="overview" data-chapter="0">
+      <div class="hero-inner">
+        <div class="hero-main">
+          <h1 class="hero-title" data-parallax="18">
+            Designing faithful evaluations<br>
+            for frontier models and agents.
+          </h1>
+          <p class="hero-lead">
+            M.Sc. NLP student at <a href="https://mbzuai.ac.ae/" target="_blank" rel="noopener">MBZUAI</a>
+            (advised by <a href="https://yovakem.github.io/" target="_blank" rel="noopener">Prof. Yova Kementchedjhieva</a>)
+            and AI Research Intern on the <strong>LongCat team at Meituan</strong> — building benchmarks and automated
+            evaluators that turn evaluation signals into stronger models and harnesses, alongside
+            <a href="https://people.csail.mit.edu/dimpapa/" target="_blank" rel="noopener">Prof. Dimitrios Papadopoulos</a>
+            and <a href="https://scholar.google.com/citations?user=OlepJ5wAAAAJ" target="_blank" rel="noopener">Prof. Weizhi Meng</a>.
+          </p>
+          <button type="button" class="opportunity-bar is-interactive" data-scroll-to="contact">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="opportunity-text">
+              Currently exploring <strong>full-time opportunities</strong> in <strong>LLM/VLM evaluation, post-training, and agentic systems</strong>.
+            </span>
+            <span class="opportunity-cta" aria-hidden="true">Contact ↓</span>
+          </button>
+        </div>
+
+        <div class="hero-foot">
+          <div class="inline-links">
+            <a href="https://scholar.google.com/citations?user=dks3OoUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+            <a href="https://github.com/XxFChen" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/xiaofu-chen-b4399b268" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+          <button type="button" class="scroll-cue" data-scroll-to="experience">Scroll to explore ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · EXPERIENCE -->
+    <section class="chapter chapter-exp" id="experience" data-chapter="1">
+      <div class="exp-column">
+        <div class="chapter-head">
+          <span class="chapter-num">02</span>
+          <h2 class="chapter-title" data-parallax="12">Experience</h2>
+        </div>
+
+        <div class="accordion-list" id="exp-accordion">
+          <article class="acc-item is-open">
+            <button type="button" class="acc-trigger" aria-expanded="true">
+              <span class="acc-left">
+                <strong class="acc-role">AI Research Intern</strong>
+                <span class="acc-org">Meituan · LongCat Team, Beijing</span>
+              </span>
+              <span class="acc-right">
+                <time>Aug 2026 — Present</time>
+                <span class="acc-plus" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="acc-drawer">
+              <div class="acc-body">
+                <p><strong>LongCat 2.5 Post-training Evaluation:</strong> Spearheaded end-to-end evaluation design and benchmark query construction across slides, web design, and posters; built an automated in-house evaluator wired into mid-training and SFT pipelines to directly gate training data selection.</p>
+                <p><strong>Harness Internalization:</strong> Developed automated evaluation pipelines, an out-of-distribution (OOD) benchmark suite, and an isolated evaluation sandbox quantifying generalization gains on unseen agentic tasks.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="acc-left">
+                <strong class="acc-role">Research Assistant</strong>
+                <span class="acc-org">MBZUAI · Abu Dhabi, UAE</span>
+              </span>
+              <span class="acc-right">
+                <time>Apr 2025 — Aug 2025</time>
+                <span class="acc-plus" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="acc-drawer">
+              <div class="acc-body">
+                <p>Advised by Prof. Yova Kementchedjhieva. Built <strong>SPECS</strong> (EMNLP 2025 Main), a specificity-enhanced reference-free metric for long captions, and initiated mechanistic probing studies of concept decodability and visual-language shortcuts in VLMs (<strong>Canonical Color</strong>, EMNLP 2026 Main; <strong>VLMs Need Words</strong>, COLM 2026).</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="acc-left">
+                <strong class="acc-role">Visiting Researcher</strong>
+                <span class="acc-org">MBZUAI · Abu Dhabi, UAE</span>
+              </span>
+              <span class="acc-right">
+                <time>Jan 2025 — Mar 2025</time>
+                <span class="acc-plus" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="acc-drawer">
+              <div class="acc-body">
+                <p>Designed specificity-focused contrastive evaluation objectives and human-judgment alignment protocols for detailed multimodal image captioning prior to beginning M.Sc. studies.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="acc-left">
+                <strong class="acc-role">Research Assistant (Remote)</strong>
+                <span class="acc-org">Xiamen University · PCL &amp; Shanghai AI Lab</span>
+              </span>
+              <span class="acc-right">
+                <time>2023 — 2024</time>
+                <span class="acc-plus" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="acc-drawer">
+              <div class="acc-body">
+                <p>Co-developed <strong>APL</strong> (ECCV 2024) and led <strong>DViN</strong> (CVPR 2025), advancing dynamic visual routing and prompt learning across 4 weakly supervised referring expression comprehension and segmentation benchmarks.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · PUBLICATIONS -->
+    <section class="chapter chapter-pubs" id="publications" data-chapter="2">
+      <div class="chapter-head chapter-head--split">
+        <div class="head-left">
+          <span class="chapter-num">03</span>
+          <h2 class="chapter-title" data-parallax="12">Selected Publications</h2>
+        </div>
+        <div class="pub-filters" role="group" aria-label="Filter publications">
+          <button type="button" class="text-filter is-active" data-pub-filter="all">All (7)</button>
+          <button type="button" class="text-filter" data-pub-filter="first">First Author (4)</button>
+          <span class="filter-note">* equal contribution</span>
+        </div>
+      </div>
+
+      <div class="pub-table" id="pub-table">
+
+        <article class="pub-item" data-first="false">
+          <div class="pub-main" role="button" tabindex="0" aria-expanded="false">
+            <span class="pub-venue">arXiv 2026</span>
+            <h3 class="pub-name">AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design</h3>
+            <span class="pub-mark"></span>
+            <div class="pub-links" onclick="event.stopPropagation()">
+              <a href="https://arxiv.org/abs/2608.13560" target="_blank" rel="noopener">Paper ↗</a>
+            </div>
+            <span class="acc-plus" aria-hidden="true"></span>
+          </div>
+          <div class="pub-drawer">
+            <div class="pub-drawer-inner">
+              <p class="pub-authors">Yaxin Luo*, Haobin Jiang*, Jialv Zou, Xu Huang, Wenhao Yan, Haodong Li, Zhengrong Yue, Jing Li, <span class="me">Xiaofu Chen</span>, Xiaohan Zhao, Jiacheng Liu, Jiacheng Cui, Zhiqiang Shen, Xiaotong Li</p>
+              <p class="pub-tldr">Co-engineered PosterBench (100-paper Main Track across 5 disciplines) and the automated per-round reward evaluator driving iterative poster design without weight updates (78.32 top score, +12.4% average gain).</p>
+              <button type="button" class="copy-bib-link" data-copy-bib="autodesign">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-first="true">
+          <div class="pub-main" role="button" tabindex="0" aria-expanded="false">
+            <span class="pub-venue is-accent">EMNLP 2026 · Main</span>
+            <h3 class="pub-name">Canonical Color as a Lens into Concept Decodability in Vision Encoders and VLMs</h3>
+            <span class="pub-mark">1st</span>
+            <div class="pub-links" onclick="event.stopPropagation()">
+              <a href="https://aclanthology.org/2026.emnlp-main.1291/" target="_blank" rel="noopener">Paper ↗</a>
+            </div>
+            <span class="acc-plus" aria-hidden="true"></span>
+          </div>
+          <div class="pub-drawer">
+            <div class="pub-drawer-inner">
+              <p class="pub-authors"><span class="me">Xiaofu Chen</span>, Stella Frank, Yova Kementchedjhieva</p>
+              <p class="pub-tldr">Linear probing on paired RGB and grayscale object datasets proves canonical color remains linearly decodable from grayscale representations and is substantially altered by multimodal post-training inside VLMs.</p>
+              <button type="button" class="copy-bib-link" data-copy-bib="color">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-first="false">
+          <div class="pub-main" role="button" tabindex="0" aria-expanded="false">
+            <span class="pub-venue">COLM 2026</span>
+            <h3 class="pub-name">VLMs Need Words: Vision Language Models Ignore Visual Detail in Favor of Semantic Anchors</h3>
+            <span class="pub-mark"></span>
+            <div class="pub-links" onclick="event.stopPropagation()">
+              <a href="https://arxiv.org/abs/2604.02486" target="_blank" rel="noopener">Paper ↗</a>
+              <a href="https://github.com/Patchwork53/VLMs-Need-Words-COLM2026" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+            <span class="acc-plus" aria-hidden="true"></span>
+          </div>
+          <div class="pub-drawer">
+            <div class="pub-drawer-inner">
+              <p class="pub-authors">Haz Sameen Shahgir, <span class="me">Xiaofu Chen</span>, Yu Fu, Erfan Shayegani, Nael Abu-Ghazaleh, Yova Kementchedjhieva, Yue Dong</p>
+              <p class="pub-tldr">Shows frontier VLMs take language shortcuts on nameable visual correspondence tasks while breaking down on unnameable details; Logit-lens analysis and targeted fine-tuning shift models toward genuine visual perception.</p>
+              <button type="button" class="copy-bib-link" data-copy-bib="vlmwords">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-first="true">
+          <div class="pub-main" role="button" tabindex="0" aria-expanded="false">
+            <span class="pub-venue is-accent">EMNLP 2025 · Main</span>
+            <h3 class="pub-name">SPECS: Specificity-Enhanced CLIPScore for Long Image Caption Evaluation</h3>
+            <span class="pub-mark">1st</span>
+            <div class="pub-links" onclick="event.stopPropagation()">
+              <a href="https://arxiv.org/abs/2509.03897" target="_blank" rel="noopener">Paper ↗</a>
+              <a href="https://github.com/mbzuai-nlp/SPECS" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+            <span class="acc-plus" aria-hidden="true"></span>
+          </div>
+          <div class="pub-drawer">
+            <div class="pub-drawer-inner">
+              <p class="pub-authors"><span class="me">Xiaofu Chen</span>, Israfel Salazar, Yova Kementchedjhieva</p>
+              <p class="pub-tldr">Reference-free metric for long image captions fine-tuned with a specificity-focused contrastive objective — matching open-source LLM judges in human correlation at a fraction of inference cost.</p>
+              <button type="button" class="copy-bib-link" data-copy-bib="specs">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-first="true">
+          <div class="pub-main" role="button" tabindex="0" aria-expanded="false">
+            <span class="pub-venue is-accent">CVPR 2025</span>
+            <h3 class="pub-name">DViN: Dynamic Visual Routing Network for Weakly Supervised Referring Expression Comprehension</h3>
+            <span class="pub-mark">1st</span>
+            <div class="pub-links" onclick="event.stopPropagation()">
+              <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Chen_DViN_Dynamic_Visual_Routing_Network_for_Weakly_Supervised_Referring_Expression_CVPR_2025_paper.html" target="_blank" rel="noopener">Paper ↗</a>
+              <a href="https://github.com/XxFChen/DViN" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+            <span class="acc-plus" aria-hidden="true"></span>
+          </div>
+          <div class="pub-drawer">
+            <div class="pub-drawer-inner">
+              <p class="pub-authors"><span class="me">Xiaofu Chen</span>, Yaxin Luo, Gen Luo, Jiayi Ji, Henghui Ding, Yiyi Zhou</p>
+              <p class="pub-tldr">Vision-conditioned sparse routing network dynamically mixing CLIP and DINOv2 representations with Routing-based Feature Alignment, achieving SOTA across 4 weakly supervised REC benchmarks and transferring to RES.</p>
+              <button type="button" class="copy-bib-link" data-copy-bib="dvin">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-first="true">
+          <div class="pub-main" role="button" tabindex="0" aria-expanded="false">
+            <span class="pub-venue is-accent">IEEE IoTJ 2025</span>
+            <h3 class="pub-name">Blockchain-Driven Distributed Edge Intelligence for Enhanced Internet of Vehicles</h3>
+            <span class="pub-mark">1st</span>
+            <div class="pub-links" onclick="event.stopPropagation()">
+              <a href="https://doi.org/10.1109/JIOT.2024.3492074" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+            <span class="acc-plus" aria-hidden="true"></span>
+          </div>
+          <div class="pub-drawer">
+            <div class="pub-drawer-inner">
+              <p class="pub-authors"><span class="me">Xiaofu Chen</span>, Weizhi Meng, Heyang Huang</p>
+              <p class="pub-tldr">Published in IEEE Internet of Things Journal (Vol. 12, No. 5, pp. 4773–4782, 2025). Combines privacy-preserving distributed edge federated learning with a lightweight PoK + PBFT consensus mechanism for vehicular networks.</p>
+              <button type="button" class="copy-bib-link" data-copy-bib="iotj">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-item" data-first="false">
+          <div class="pub-main" role="button" tabindex="0" aria-expanded="false">
+            <span class="pub-venue">ECCV 2024</span>
+            <h3 class="pub-name">APL: Anchor-based Prompt Learning for One-stage Weakly Supervised Referring Expression Comprehension</h3>
+            <span class="pub-mark"></span>
+            <div class="pub-links" onclick="event.stopPropagation()">
+              <a href="https://eccv.ecva.net/virtual/2024/poster/2620" target="_blank" rel="noopener">Paper ↗</a>
+            </div>
+            <span class="acc-plus" aria-hidden="true"></span>
+          </div>
+          <div class="pub-drawer">
+            <div class="pub-drawer-inner">
+              <p class="pub-authors">Yaxin Luo, Jiayi Ji, <span class="me">Xiaofu Chen</span>, Yuxin Zhang, Tianhe Ren, Gen Luo</p>
+              <p class="pub-tldr">Anchor-based prompt encoder leveraging position, color, and category prompts alongside dual text-reconstruction and visual-alignment auxiliary losses for one-stage weakly supervised REC and RES.</p>
+              <button type="button" class="copy-bib-link" data-copy-bib="apl">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 04 · EDUCATION -->
+    <section class="chapter chapter-edu" id="education" data-chapter="3">
+      <div class="chapter-head">
+        <span class="chapter-num">04</span>
+        <h2 class="chapter-title" data-parallax="12">Education</h2>
+      </div>
+
+      <div class="edu-list">
+        <article class="edu-row">
+          <span class="edu-idx">01</span>
+          <h3 class="edu-school">MBZUAI</h3>
+          <span class="edu-loc">Abu Dhabi, UAE</span>
+        </article>
+
+        <article class="edu-row">
+          <span class="edu-idx">02</span>
+          <h3 class="edu-school">Technical University of Denmark (DTU)</h3>
+          <span class="edu-loc">Copenhagen, Denmark</span>
+        </article>
+
+        <article class="edu-row">
+          <span class="edu-idx">03</span>
+          <h3 class="edu-school">Heilongjiang Institute of Technology</h3>
+          <span class="edu-loc">Harbin, China</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 · CONTACT -->
+    <section class="chapter chapter-contact" id="contact" data-chapter="4">
+      <div class="closing-stage">
+        <p class="kicker">05 &nbsp;·&nbsp; CONTACT</p>
+        <h2 class="closing-title" data-parallax="14">
+          Let's talk evaluation,<br>
+          benchmarks &amp; agents.
+        </h2>
+        <div class="opportunity-bar">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="opportunity-text">
+            Currently exploring <strong>full-time opportunities</strong> in <strong>LLM/VLM evaluation, post-training, and agentic systems</strong>.
+          </span>
+        </div>
+        <a class="closing-email" href="mailto:cxfb1t@163.com">cxfb1t@163.com</a>
+      </div>
+
+      <footer class="closing-foot">
+        <div class="inline-links">
+          <button type="button" class="copy-email-btn" id="copy-email-btn">Copy Email</button>
+          <a href="https://scholar.google.com/citations?user=dks3OoUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a href="https://github.com/XxFChen" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/xiaofu-chen-b4399b268" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <div class="foot-right">
+          <span>Abu Dhabi · Beijing · 2026</span>
+          <button type="button" class="back-top" data-scroll-to="overview">Back to top ↑</button>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="assets/site/field.js" defer></script>
+  <script src="assets/site/main.js" defer></script>
+</body>
+</html>
