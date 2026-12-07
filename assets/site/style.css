@@ -402,27 +402,6 @@ a:focus-visible,
   overflow: hidden;
 }
 
-.lusion-arc {
-  position: absolute;
-  top: 0;
-  left: -4%;
-  width: min(740px, 78vw);
-  max-height: 100%;
-  height: auto;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0.9;
-  will-change: transform;
-}
-
-.lusion-arc--closing {
-  left: auto;
-  right: -8%;
-  top: 6%;
-  width: min(640px, 68vw);
-  opacity: 0.28;
-}
-
 .hero-inner {
   position: relative;
   z-index: 2;
@@ -1040,17 +1019,6 @@ a:focus-visible,
     padding: 7px 12px;
     font-size: 10.5px;
     gap: 7px;
-  }
-  .lusion-arc {
-    left: -32%;
-    top: 18px;
-    width: 100vw;
-    opacity: 0.24;
-  }
-  .lusion-arc--closing {
-    right: -30%;
-    width: 105vw;
-    opacity: 0.22;
   }
   .title-line--offset,
   .title-line--sm-offset {
